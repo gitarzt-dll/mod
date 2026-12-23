@@ -1,0 +1,14 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '[6.0.36,6.2)'
+}
+version = '1.0.0'
+group = 'com.visuals'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+minecraft {
+    mappings channel: 'official', version: '1.21.5'
+    reobf = false
+}
+repositories { mavenCentral() }
+dependencies { minecraft 'net.minecraftforge:forge:1.21.5-55.1.0' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
